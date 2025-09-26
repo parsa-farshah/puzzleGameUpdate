@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Puzzle Game</title>
+    <link rel="stylesheet" href="src/styles/output.css" />
+    <link
+      rel="shortcut icon"
+      href="src/images/puzzle.png"
+      type="image/x-icon"
+    />
+  </head>
+  <body>
+    <main class="w-full h-[100vh] bg-white flex justify-center items-center">
+      <section
+        class="w-[95%] h-[95%] border-2 border-[#00000031] rounded-4xl bg-[#ffffdd] flex flex-col justify-center items-center relative"
+      >
+        <h4 class="font-bold text-2xl">Puzzle Game</h4>
+        <p
+          class="font-semibold text-[8px] text-center md:text-[16px]  mb-2 capitalize text-gray-600"
+        >
+          for play click on Humbeger Menu And Select Game
+        </p>
+        <img
+          class="w-[300px] h-[500px] shadow-2xl"
+          src="src/images/image.jpg"
+          alt=""
+        />
+        <!------------------------- menu ----------------------------->
+        <div
+          class="w-[60px] md:w-[150px] h-fit absolute top-5 left-5 bg-amber-400 rounded-3xl flex justify-center items-center inset-shadow-sm inset-shadow-black flex-wrap py-6"
+        >
+          <figure class="w-full flex justify-center items-center">
+            <img
+              id="btnMenu"
+              class="w-[30px] h-[30px] cursor-pointer hover:scale-110 duration-500"
+              src="src/images/menu.png"
+              alt=""
+            />
+          </figure>
+          <div id="subMenu" class="hidden flex-col items-center gap-3 mt-3">
+            <span class="text-[12px] sm:text-[16px] font-bold"
+              ><a href="#">Home</a></span
+            >
+            <span class="text-[12px] sm:text-[16px] font-bold"
+              ><a href="src/pages/49pieces.html">Game</a></span
+            >
+            <span class="text-[12px] sm:text-[16px] font-bold capitalize"
+              ><a href="src/pages/mySocial.html">My social</a></span
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+  <script src="src/js/home.js"></script>
+</html>
